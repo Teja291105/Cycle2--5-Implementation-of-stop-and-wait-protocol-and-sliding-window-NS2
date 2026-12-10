@@ -68,10 +68,7 @@
 ## $ns run
  
 # OUTPUT:
-
-
-
-
+<img width="1280" height="719" alt="image" src="https://github.com/user-attachments/assets/bb4e82b7-b41c-46e3-acd0-54abf347eb4f" />
 
 ## MARK ALLOCATION	TOTAL MARKS	MARKS OBTAINED
 ## PERFORMANCE	20	
