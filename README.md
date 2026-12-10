@@ -69,5 +69,6 @@
  
 # OUTPUT:
 <img width="1280" height="719" alt="image" src="https://github.com/user-attachments/assets/bb4e82b7-b41c-46e3-acd0-54abf347eb4f" />
-## RESULT:
+
+#  RESULT:
 Thus the Stop and Wait protocol is implemented using NS2 and the output is verified successfully.
